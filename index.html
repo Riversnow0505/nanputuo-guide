@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.5,user-scalable=yes">
+<title>南普陀寺 · 拜佛指引详解</title>
+<style>
+/* ===== Reset & Base ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",sans-serif;background:#faf8f5;color:#2c2c2c;line-height:1.7;min-height:100vh}
+img{max-width:100%;height:auto}
+
+/* ===== Container ===== */
+.container{max-width:820px;margin:0 auto;padding:0 20px}
+
+/* ===== Hero ===== */
+.hero{background:linear-gradient(135deg,#8b2500 0%,#b83c1a 30%,#d4542c 70%,#e8a87c 100%);color:#fff;padding:60px 20px 50px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' opacity='0.06'%3E%3Cpath d='M100 5L194 100L100 195L5 100Z' fill='gold'/%3E%3C/svg%3E") repeat;background-size:120px;opacity:0.08}
+.hero h1{font-size:clamp(2rem,5vw,3rem);font-weight:700;letter-spacing:6px;position:relative;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+.hero .subtitle{font-size:clamp(1rem,2.5vw,1.2rem);margin-top:12px;letter-spacing:3px;opacity:.92;font-weight:300}
+.hero .tagline{font-size:clamp(.85rem,2vw,.95rem);margin-top:18px;opacity:.8;letter-spacing:2px}
+.hero .meta{font-size:.8rem;margin-top:24px;opacity:.6;letter-spacing:1px}
+.hero .divider{width:60px;height:2px;background:rgba(255,215,0,.6);margin:20px auto}
+
+/* ===== Section ===== */
+.section{padding:40px 0}
+.section-alt{background:#fff;border-radius:12px;margin:0 12px 20px;padding:40px 24px;box-shadow:0 2px 12px rgba(0,0,0,.05)}
+.section-header{text-align:center;margin-bottom:32px}
+.section-number{display:inline-block;background:linear-gradient(135deg,#8b2500,#d4542c);color:#fff;width:44px;height:44px;line-height:44px;border-radius:50%;font-size:1.2rem;font-weight:700;margin-bottom:12px}
+.section-header h2{font-size:clamp(1.3rem,3vw,1.6rem);color:#3a1a0a;letter-spacing:3px}
+.section-header p{color:#888;font-size:.9rem;margin-top:6px}
+
+/* ===== Temple Layout ===== */
+.layout-diagram{position:relative;padding:20px 0}
+.layout-axis{text-align:center;color:#b83c1a;font-size:.85rem;letter-spacing:4px;margin:16px 0 8px;opacity:.7}
+.layout-item{display:flex;align-items:center;gap:16px;padding:14px 18px;margin:6px 0;background:#faf5f0;border-radius:10px;border-left:4px solid #b83c1a;transition:transform .2s}
+.layout-item:hover{transform:translateX(4px)}
+.layout-item .num{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#8b2500,#d4542c);color:#fff;text-align:center;line-height:28px;font-size:.8rem;font-weight:700;flex-shrink:0}
+.layout-item .content{flex:1}
+.layout-item .content h4{font-size:1rem;color:#3a1a0a;margin-bottom:2px}
+.layout-item .content p{font-size:.85rem;color:#888}
+.layout-item .content .deity{font-size:.8rem;color:#b83c1a;margin-top:2px}
+.layout-side{display:flex;gap:12px;margin:8px 0}
+.layout-side .side-item{flex:1;padding:12px 14px;border-radius:10px;text-align:center}
+.layout-side .side-item.left{background:#f0f4f0;border-left:4px solid #5a8a5a}
+.layout-side .side-item.right{background:#fdf5e6;border-left:4px solid #c9a96e}
+.layout-side .side-item h4{font-size:.9rem;margin-bottom:4px}
+.layout-side .side-item p{font-size:.8rem;color:#888}
+.layout-side .side-item .deity{font-size:.78rem;color:#b83c1a;margin-top:3px}
+.layout-arrow{text-align:center;color:#b83c1a;font-size:1.2rem;margin:4px 0;opacity:.6}
+.layout-sub{font-size:.82rem;text-align:center;color:#999;margin:10px 0 16px;letter-spacing:1px}
+
+/* ===== Hall Cards ===== */
+.hall-card{background:#faf5f0;border-radius:12px;padding:28px 22px;margin-bottom:20px;border:1px solid #f0e8e0}
+.hall-card .hall-icon{font-size:2rem;margin-bottom:8px}
+.hall-card h3{font-size:1.15rem;color:#3a1a0a;margin-bottom:2px}
+.hall-card .hall-sub{font-size:.82rem;color:#b83c1a;margin-bottom:14px;letter-spacing:1px}
+.hall-card .meaning{padding:12px 16px;background:#fff;border-radius:8px;margin-bottom:12px;font-size:.92rem;border-left:3px solid #b83c1a}
+.hall-card .meaning .label{color:#b83c1a;font-size:.78rem;font-weight:600;letter-spacing:2px;margin-bottom:4px}
+.hall-card .pray-for{padding:12px 16px;background:#fdf5e6;border-radius:8px;font-size:.9rem;border-left:3px solid #c9a96e}
+.hall-card .pray-for .label{color:#c9a96e;font-size:.78rem;font-weight:600;letter-spacing:2px;margin-bottom:4px}
+.hall-card .tip{padding:10px 14px;background:#e8f4ed;border-radius:8px;margin-top:10px;font-size:.85rem;border-left:3px solid #5a8a5a}
+.hall-card .hall-icons{font-size:2.4rem;margin-bottom:6px}
+
+/* ===== Worship Route ===== */
+.route-step{display:flex;gap:14px;padding:16px 0;border-bottom:1px dashed #e8ddd0;margin-bottom:0}
+.route-step:last-child{border:none}
+.route-step .step-num{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#8b2500,#d4542c);color:#fff;text-align:center;line-height:32px;font-size:.85rem;font-weight:700;flex-shrink:0;margin-top:2px}
+.route-step .step-content{flex:1}
+.route-step .step-content h4{font-size:.98rem;color:#3a1a0a;margin-bottom:4px}
+.route-step .step-content p{font-size:.88rem;line-height:1.7;color:#555}
+.route-step .step-content .quote{color:#b83c1a;font-size:.82rem;margin-top:4px;font-style:italic}
+
+/* ===== Quick Reference Table ===== */
+.table-wrap{overflow-x:auto;margin:0 -4px}
+table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:600px}
+thead th{background:linear-gradient(135deg,#8b2500,#b83c1a);color:#fff;padding:12px 10px;text-align:left;font-weight:500;letter-spacing:1px;position:sticky;top:0}
+thead th:first-child{border-radius:8px 0 0 0}
+thead th:last-child{border-radius:0 8px 0 0}
+tbody td{padding:10px;border-bottom:1px solid #f0e8e0;vertical-align:top}
+tbody tr:nth-child(even){background:#faf5f0}
+tbody tr:hover{background:#f5ede5}
+tbody td:first-child{font-size:.78rem;color:#888;white-space:nowrap}
+tbody td:nth-child(2){font-weight:600;color:#3a1a0a}
+tbody td:nth-child(3){color:#b83c1a}
+tbody td:nth-child(4){color:#555}
+tbody td:last-child{font-size:.8rem;color:#888}
+
+/* ===== Etiquette Items ===== */
+.etiquette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.etiquette-item{background:#faf5f0;border-radius:10px;padding:18px 20px;border:1px solid #f0e8e0;transition:transform .2s}
+.etiquette-item:hover{transform:translateY(-2px)}
+.etiquette-item .icon{font-size:1.5rem;margin-bottom:6px}
+.etiquette-item h4{font-size:.95rem;color:#3a1a0a;margin-bottom:6px}
+.etiquette-item p{font-size:.85rem;color:#666;line-height:1.6}
+
+/* ===== Practical Info ===== */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.info-card{text-align:center;padding:24px 16px;background:#faf5f0;border-radius:10px;border:1px solid #f0e8e0;transition:transform .2s}
+.info-card:hover{transform:translateY(-2px)}
+.info-card .icon{font-size:2rem;margin-bottom:8px}
+.info-card h4{font-size:.9rem;color:#3a1a0a;margin-bottom:6px}
+.info-card p{font-size:.84rem;color:#666;line-height:1.6}
+
+/* ===== Footer ===== */
+footer{background:#2c1a0a;color:rgba(255,255,255,.7);text-align:center;padding:40px 20px;margin-top:30px}
+footer p{font-size:.85rem;line-height:1.8}
+footer .blessing{color:#c9a96e;font-size:.9rem;margin-bottom:12px;letter-spacing:2px}
+
+/* ===== Section Title Decor ===== */
+.section-alt .section-header .section-number{background:linear-gradient(135deg,#6b1800,#a83818)}
+
+/* ===== Intra-page Nav ===== */
+.nav-bar{background:#fff;border-bottom:1px solid #f0e8e0;padding:10px 0;position:sticky;top:0;z-index:100}
+.nav-bar .container{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.nav-bar a{display:inline-block;padding:6px 14px;border-radius:20px;font-size:.78rem;color:#666;text-decoration:none;border:1px solid #e0d5c8;transition:all .2s}
+.nav-bar a:hover{background:#b83c1a;color:#fff;border-color:#b83c1a}
+
+/* ===== Responsive ===== */
+@media(max-width:640px){
+.hero{padding:40px 16px 36px}
+.section-alt{padding:28px 16px;margin:0 6px 16px}
+.layout-side{flex-direction:column}
+.layout-side .side-item{text-align:left}
+.etiquette-grid{grid-template-columns:1fr}
+.info-grid{grid-template-columns:1fr 1fr}
+.nav-bar a{padding:5px 10px;font-size:.74rem}
+}
+@media(max-width:400px){
+.info-grid{grid-template-columns:1fr}
+}
+@media(hover:none){
+.layout-item:hover,.etiquette-item:hover,.info-card:hover{transform:none}
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:#faf8f5}
+::-webkit-scrollbar-thumb{background:#d4c5b8;border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:#b8a898}
+</style>
+</head>
+<body>
+
+<!-- === Hero === -->
+<header class="hero">
+  <h1>南普陀寺</h1>
+  <p class="subtitle">— 拜佛指引 · 殿堂详解 · 礼佛仪轨 —</p>
+  <p class="tagline">📿 闽南第一古刹 · 免费赠香 · 千年禅意</p>
+  <div class="divider"></div>
+  <p class="meta">「 一花一世界，一叶一如来 」</p>
+  <p class="meta" style="margin-top:6px;opacity:.45;font-size:.72rem">创作者：River · 资料整理自南普陀寺官方信息及实地参访经验 · 2026年</p>
+</header>
+
+<!-- === Nav === -->
+<nav class="nav-bar">
+  <div class="container">
+    <a href="#layout">❶ 寺院布局</a>
+    <a href="#route">❷ 拜佛路线</a>
+    <a href="#halls">❸ 殿堂详解</a>
+    <a href="#quickref">❹ 速查表</a>
+    <a href="#etiquette">❺ 礼佛礼仪</a>
+    <a href="#info">❻ 实用信息</a>
+  </div>
+</nav>
+
+<div class="container">
+
+<!-- ==================== SECTION 1: 寺院布局 ==================== -->
+<section id="layout" class="section">
+  <div class="section-alt">
+    <div class="section-header">
+      <div class="section-number">❶</div>
+      <h2>寺院布局 · 一目了然</h2>
+      <p>南普陀寺中轴线依山而上 · 偏殿左右对称</p>
+    </div>
+
+    <!-- Layout items -->
+    <div class="layout-diagram">
+      <!-- Top: 五老峰 -->
+      <div class="layout-item" style="border-left-color:#5a8a5a">
+        <div class="num" style="background:linear-gradient(135deg,#5a8a5a,#8ab87a)">⛰</div>
+        <div class="content">
+          <h4>五老峰 · 文殊院</h4>
+          <p>俯瞰厦大全景 · 摩崖石刻</p>
+          <div class="deity">文殊菩萨</div>
+        </div>
+      </div>
+      <div class="layout-arrow">↑</div>
+
+      <!-- 5: 藏经阁 -->
+      <div class="layout-item">
+        <div class="num">5</div>
+        <div class="content">
+          <h4>藏经阁（法堂）</h4>
+          <p>中轴线最高建筑 · 万卷经藏</p>
+          <div class="deity">二十八尊缅甸玉佛</div>
+        </div>
+      </div>
+      <div class="layout-arrow">↑</div>
+
+      <!-- 4: 大悲殿 -->
+      <div class="layout-item">
+        <div class="num">4</div>
+        <div class="content">
+          <h4>大悲殿</h4>
+          <p>八角三重飞檐 · 无钉建筑</p>
+          <div class="deity">四面千手观音</div>
+        </div>
+      </div>
+      <div class="layout-arrow">↑</div>
+
+      <!-- 3: 大雄宝殿 -->
+      <div class="layout-item">
+        <div class="num">3</div>
+        <div class="content">
+          <h4>大雄宝殿 · 罗汉堂</h4>
+          <p>寺院核心 · 闽南佛殿特色</p>
+          <div class="deity">三世尊佛 · 西方三圣 · 十八罗汉</div>
+        </div>
+      </div>
+      <div class="layout-arrow">↑</div>
+
+      <!-- 2: 天王殿 + 两侧偏殿 -->
+      <div class="layout-item">
+        <div class="num">2</div>
+        <div class="content">
+          <h4>天王殿</h4>
+          <p>入寺第一殿 · 山门之首</p>
+          <div class="deity">弥勒佛 · 四大天王 · 韦驮菩萨</div>
+        </div>
+      </div>
+
+      <!-- 两侧偏殿 -->
+      <div class="layout-side">
+        <div class="side-item left">
+          <h4>🕯 地藏殿（东）</h4>
+          <p>天王殿东侧 · 钟楼下方</p>
+          <div class="deity">地藏王菩萨</div>
+        </div>
+        <div class="side-item right">
+          <h4>💰 伽蓝殿（西）</h4>
+          <p>天王殿西侧 · 鼓楼下方</p>
+          <div class="deity">伽蓝菩萨（关公）</div>
+        </div>
+      </div>
+
+      <p class="layout-sub">钟楼 → 地藏王菩萨（晨钟） | 鼓楼 → 伽蓝菩萨（暮鼓）</p>
+
+      <div class="layout-arrow">↑</div>
+
+      <!-- 1: 山门 -->
+      <div class="layout-item" style="border-left-color:#c9a96e">
+        <div class="num">1</div>
+        <div class="content">
+          <h4>山门 · 放生池</h4>
+          <p>免费赠香 · 净手静心</p>
+        </div>
+      </div>
+
+      <p class="layout-axis">⬆ 中轴线依山而上 · 偏殿左右对称 ⬆</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECTION 2: 拜佛路线 ==================== -->
+<section id="route" class="section">
+  <div class="section-alt">
+    <div class="section-header">
+      <div class="section-number">❷</div>
+      <h2>拜佛路线 · 步步心诚</h2>
+      <p>按中轴线依次礼拜，东西偏殿随缘</p>
+    </div>
+
+    <div class="route-step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h4>🏛 入山门 · 净手领香</h4>
+        <p>从东山门进入，在入口处<b>免费领取一支清香</b>。先到天王殿前广场，将香点燃，<b>举至眉心</b>，四方礼拜，插入香炉。</p>
+        <div class="quote">「一支清香，三界通明」</div>
+      </div>
+    </div>
+
+    <div class="route-step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h4>🙏 天王殿 · 欢喜心开始</h4>
+        <p>礼拜<b>弥勒佛</b>（生欢喜心）→ 两侧<b>四大天王</b>（祈风调雨顺）→ 殿后<b>韦驮菩萨</b>（护持道场）。合掌鞠躬，心念虔诚。</p>
+      </div>
+    </div>
+
+    <div class="route-step">
+      <div class="step-num">⬅</div>
+      <div class="step-content">
+        <h4>🕯 天王殿前 · 东侧地藏殿 / 西侧伽蓝殿</h4>
+        <p>
+          <b>东→地藏殿：</b>礼拜<b>地藏王菩萨</b>，为已故亲人超度、为在世父母祈福延寿。<br>
+          <b>西→伽蓝殿：</b>礼拜<b>伽蓝菩萨（关公）</b>，求财源广进、事业兴旺、小人远离。<br>
+          <span style="color:#b83c1a;font-size:.82rem">两殿上方分别是钟楼和鼓楼，晨钟暮鼓，警醒世人。</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="route-step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h4>🪷 大雄宝殿 · 正殿大拜</h4>
+        <p>寺院核心，肃穆庄严。礼拜<b>三世尊佛</b>——正中释迦牟尼佛（求智慧）、左侧药师佛（祈健康）、右侧阿弥陀佛（求福报）。殿两侧有<b>罗汉堂</b>，供奉十八罗汉。</p>
+        <p style="color:#b83c1a;font-size:.85rem;margin-top:4px"><b>殿内禁止拍照，保持安静。</b></p>
+      </div>
+    </div>
+
+    <div class="route-step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <h4>🌟 大悲殿 · 观音灵感</h4>
+        <p>南普陀香火最盛之处。礼拜<b>四面千手观音</b>，顺时针绕殿三圈，口中默念"南无观世音菩萨"。</p>
+        <p style="color:#c9a96e;font-size:.85rem;margin-top:4px"><b>重点祈愿：平安 · 消灾 · 满愿</b></p>
+      </div>
+    </div>
+
+    <div class="route-step">
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <h4>📚 藏经阁 · 顶礼法宝</h4>
+        <p>中轴线最高建筑。一层法堂（讲经说法之处），二层供奉<b>二十八尊缅甸玉佛</b>，藏数万卷经书。外观可拍照，内部不开放。</p>
+      </div>
+    </div>
+
+    <div class="route-step">
+      <div class="step-num">⛰</div>
+      <div class="step-content">
+        <h4>🌄 后山文殊院 · 五老峰（可选）</h4>
+        <p>大悲殿后方右转至后山，先见<b>洗心池</b>，旁有<b>文殊院</b>，供奉<b>文殊菩萨</b>（求学业智慧）。再登五老峰，全程石阶，登顶约20-30分钟。沿途有<b>"心即是佛""为善最乐"</b>等摩崖石刻。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECTION 3: 殿堂详解 ==================== -->
+<section id="halls" class="section">
+  <div class="section-alt">
+    <div class="section-header">
+      <div class="section-number">❸</div>
+      <h2>殿堂详解 · 每尊佛的意義</h2>
+      <p>知其所拜，方得其所</p>
+    </div>
+
+    <!-- 中轴线正殿 -->
+    <h3 style="font-size:1.1rem;color:#3a1a0a;margin:0 0 16px;letter-spacing:2px;text-align:center">🏯 中轴线正殿</h3>
+
+    <!-- 天王殿 -->
+    <div class="hall-card">
+      <div class="hall-icon">🏯</div>
+      <h3>天王殿 · 入寺第一殿</h3>
+      <div class="hall-sub">弥勒佛 · 四大天王 · 韦驮菩萨</div>
+      <p style="font-size:.9rem;margin-bottom:16px">天王殿是进入寺院后的第一座殿堂，寓意入佛门先学会<b>"放下"与"欢喜"</b>。大肚弥勒笑脸相迎，提醒世人——<span style="color:#b83c1a">大肚能容，容天下难容之事；开口便笑，笑世间可笑之人。</span></p>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">☺</span><h4 style="font-size:.95rem;color:#3a1a0a">弥勒佛</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">未来佛 · 当来下生佛</p>
+        <div class="meaning"><div class="label">📖 含义</div>释迦牟尼佛的继任者，将在未来娑婆世界成佛。大肚形象象征<b>包容、欢喜、慈悲</b>，教导世人以开阔心胸面对一切。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>开心豁达、化解烦恼、广结善缘。适合心情郁结、需要平和心态时礼拜。</div>
+      </div>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">⚔</span><h4 style="font-size:.95rem;color:#3a1a0a">四大天王</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">护世四天王 · 风调雨顺</p>
+        <div class="meaning"><div class="label">📖 含义</div>东方持国天王（持琵琶 · <b>调</b>）→ 南方增长天王（持剑 · <b>风</b>）→ 西方广目天王（持蛇 · <b>顺</b>）→ 北方多闻天王（持伞 · <b>雨</b>），合为<b>"风调雨顺"</b>，护持佛法、护佑众生。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>国泰民安、事业顺遂、家庭和睦。四天王分别主管各方，四季平安。</div>
+      </div>
+
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">🛡</span><h4 style="font-size:.95rem;color:#3a1a0a">韦驮菩萨</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">护法神 · 佛教护法</p>
+        <div class="meaning"><div class="label">📖 含义</div>弥勒佛背后，面向大雄宝殿，手持金刚杵。据传释迦牟尼佛涅槃后，韦驮护法、驱邪扶正，是<b>佛教寺院最重要的护法神</b>之一。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>出入平安、驱邪避灾、护持修行。适合远行、出行前礼拜。</div>
+      </div>
+    </div>
+
+    <!-- 大雄宝殿 -->
+    <div class="hall-card">
+      <div class="hall-icon">🪷</div>
+      <h3>大雄宝殿 · 寺院核心</h3>
+      <div class="hall-sub">三世尊佛 · 西方三圣 · 罗汉堂</div>
+      <p style="font-size:.9rem;margin-bottom:16px">大雄宝殿是整座寺院的核心与灵魂。"大雄"是释迦牟尼佛的德号，意为佛有大威力，能降伏一切烦恼。闽南特色的重檐飞脊建筑，庄严肃穆。殿内供奉<b>三世尊佛</b>，殿后供奉<b>西方三圣</b>，殿两侧为<b>罗汉堂</b>，供奉十八罗汉。</p>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">☸</span><h4 style="font-size:.95rem;color:#3a1a0a">释迦牟尼佛（正中）</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">本师佛 · 娑婆世界教主</p>
+        <div class="meaning"><div class="label">📖 含义</div>佛教创始人，此世界的教化之主。教导众生<b>离苦得乐、觉悟真理</b>。"释迦"意为能仁，"牟尼"意为寂默，代表慈悲与智慧。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>开启智慧、学业精进、工作顺利、消除迷惑。适合求学、求智慧、求方向时礼拜。</div>
+      </div>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">💚</span><h4 style="font-size:.95rem;color:#3a1a0a">药师佛（左侧）</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">药师琉璃光如来 · 东方琉璃世界</p>
+        <div class="meaning"><div class="label">📖 含义</div>东方琉璃世界教主，发十二大愿救度众生<b>脱离病苦、消灾延寿</b>。身蓝琉璃色，手持药钵或药树，是佛教中的"医王"。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>身体健康、疾病痊愈、延年益寿。适合为家人健康祈福、自身调理时礼拜。</div>
+      </div>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">🔆</span><h4 style="font-size:.95rem;color:#3a1a0a">阿弥陀佛（右侧）</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">无量光佛 · 西方极乐世界教主</p>
+        <div class="meaning"><div class="label">📖 含义</div>西方极乐世界教主，又名<b>无量光佛、无量寿佛</b>。发四十八大愿，接引众生往生极乐净土。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>福寿绵长、临终安乐、往生善处。适合为长辈祈福、求福报时礼拜。</div>
+      </div>
+
+      <div class="tip">
+        <b>殿后 · 西方三圣：</b>阿弥陀佛（居中，无量光寿）→ 观音菩萨（左胁侍，大慈大悲）→ 大势至菩萨（右胁侍，喜舍智慧）。<br>
+        <b>殿两侧 · 罗汉堂：</b>供奉<b>十八罗汉</b>，是已证果位、护持佛法的圣者，代表修行路上的不同法门，可随缘礼拜。
+      </div>
+    </div>
+
+    <!-- 大悲殿 -->
+    <div class="hall-card">
+      <div class="hall-icon">🪷</div>
+      <h3>大悲殿 · 观音灵感</h3>
+      <div class="hall-sub">四面千手观音 · 八角无钉建筑奇观</div>
+      <p style="font-size:.9rem;margin-bottom:12px">大悲殿是南普陀寺的<b>灵魂所在</b>，也是香火最鼎盛之处。因寺院以供奉观音为主，且在浙江普陀山之南，故名"南普陀"。建筑为八角亭式三重飞檐，中间藻井由斗拱层层叠架而成，<b>无一根铁钉</b>，堪称古代建筑奇迹。</p>
+      <p style="font-size:.9rem;margin-bottom:16px">殿内正中供奉<b>四面观音</b>（四方面向东南西北），其余各面为48臂观音（千手千眼），造型优美、姿态各异。信众多在此<b>顺时针绕殿三圈</b>，口念"南无观世音菩萨"。</p>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">🌊</span><h4 style="font-size:.95rem;color:#3a1a0a">千手观音 · 四面观音</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">大慈大悲 · 寻声救苦</p>
+        <div class="meaning"><div class="label">📖 含义</div>观世音菩萨，<b>"观"众生"音"声而"救"其苦难</b>。千手代表遍护众生，千眼代表遍观世间。四面观音面向四方，<b>无所不在、无时不悲</b>。在闽南地区，观音信仰最为普遍。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>一切皆可——<b>平安健康、消灾免难、婚姻家庭、事业学业、求子求福</b>。观音以"千处祈求千处应"著称，心诚则灵。</div>
+      </div>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">🔄</span><h4 style="font-size:.95rem;color:#3a1a0a">大悲殿礼拜仪轨</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">顺时针绕殿 · 持咒念名</p>
+        <div class="meaning"><div class="label">📖 相传做法</div>进入大悲殿，先合掌三拜。然后<b>顺时针绕殿三圈</b>（左进右出），绕行时心中默念"南无观世音菩萨"或"六字大明咒——唵嘛呢叭咪吽"。绕毕，再于殿前合掌回向。<br><span style="color:#b83c1a;font-size:.82rem">顺时针象征顺遂如意，三圈代表身口意三业清净。</span></div>
+      </div>
+
+      <div class="tip">💡 小提示：大悲殿建筑精巧，可抬头欣赏藻井斗拱，无钉结构的建筑之美。</div>
+    </div>
+
+    <!-- 藏经阁 -->
+    <div class="hall-card">
+      <div class="hall-icon">📜</div>
+      <h3>藏经阁 · 法藏宝库</h3>
+      <div class="hall-sub">法堂 · 玉佛殿 · 万卷经藏</div>
+      <p style="font-size:.9rem;margin-bottom:12px">藏经阁是中轴线上最高建筑，歇山重檐式双层楼阁。一层为<b>法堂</b>，是僧人讲经说法之所；二层为<b>玉佛殿</b>，内供28尊缅甸玉佛，并珍藏数万卷佛教经典及珍贵文物，如明版《大藏经》、弘一法师手稿等。外观可拍照，内部不对外开放。</p>
+      <p style="font-size:.9rem;margin-bottom:16px">值得留意的是藏经阁门前对联，多含禅机。在此顶礼，是<b>对佛法的恭敬</b>——佛法僧三宝中，法为佛之教言，顶礼藏经即是礼拜佛陀的智慧。</p>
+      <div class="pray-for"><div class="label">🙏 参拜意义</div>藏经阁虽不开放入内，但在阁前合掌礼拜，表达对<b>佛法僧三宝</b>的恭敬之心，祈愿智慧增长、福慧双修。</div>
+    </div>
+
+    <!-- 偏殿 -->
+    <h3 style="font-size:1.1rem;color:#3a1a0a;margin:24px 0 16px;letter-spacing:2px;text-align:center">🕯 偏殿 · 两侧配殿</h3>
+
+    <!-- 地藏殿 -->
+    <div class="hall-card">
+      <div class="hall-icon">🕯</div>
+      <h3>地藏殿 · 孝亲报恩</h3>
+      <div class="hall-sub">天王殿东侧 · 钟楼下方</div>
+      <p style="font-size:.9rem;margin-bottom:16px">地藏殿位于天王殿东侧，上方为钟楼。<b>晨钟</b>悠扬，划破寂静，唤醒世人内心的善念。地藏王菩萨与娑婆世界众生因缘极深，以"地狱不空，誓不成佛"的大愿著称。</p>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">🕯</span><h4 style="font-size:.95rem;color:#3a1a0a">地藏王菩萨</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">大愿地藏 · 幽冥教主</p>
+        <div class="meaning"><div class="label">📖 含义</div>地藏菩萨在过去世曾为婆罗门女、光目女等，为救度堕入恶道的母亲而发下宏大誓愿。<b>"地狱不空，誓不成佛；众生度尽，方证菩提"</b>——这是地藏菩萨最著名的誓愿，代表<b>至孝、大愿、救度</b>。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>超度祖先、为已故亲人祈福、为在世父母延寿、消除业障。地藏菩萨掌管幽冥界，特别适合为长辈祈福、追思故人时礼拜。</div>
+      </div>
+
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">🔔</span><h4 style="font-size:.95rem;color:#3a1a0a">钟楼 · 晨钟警世</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">钟鸣三千界 · 惊醒梦中人</p>
+        <div class="meaning"><div class="label">📖 含义</div>地藏殿上方为<b>钟楼</b>。清晨钟声悠扬，意在唤醒世人的迷梦。佛教有"闻钟声，烦恼轻，智慧长，菩提生"之说。钟声108响，代表消除108种烦恼。</div>
+        <div class="tip">💡 小提示：路过钟楼时可驻足片刻，静心聆听，想象晨钟之声，寓意"惊醒梦中人"。</div>
+      </div>
+    </div>
+
+    <!-- 伽蓝殿 -->
+    <div class="hall-card">
+      <div class="hall-icon">💰</div>
+      <h3>伽蓝殿 · 招财进宝</h3>
+      <div class="hall-sub">天王殿西侧 · 鼓楼下方</div>
+      <p style="font-size:.9rem;margin-bottom:16px">伽蓝殿位于天王殿西侧，上方为鼓楼。<b>暮鼓</b>沉沉，让人在喧嚣尘世中寻得片刻宁静。这里供奉的伽蓝菩萨，正是大家熟悉的<b>关公（关羽）</b>，是佛教寺院中最常见的护法神之一，也是求财求事业的福神。</p>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">⚔</span><h4 style="font-size:.95rem;color:#3a1a0a">伽蓝菩萨 · 关公</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">伽蓝圣众 · 佛教护法 · 武财神</p>
+        <div class="meaning"><div class="label">📖 含义</div>伽蓝是梵语"僧伽蓝摩"的简称，意为寺院。伽蓝菩萨即<b>寺院的守护神</b>。中国寺院多以<b>关公（关羽）</b>为伽蓝菩萨形象，源自其忠义仁勇的精神。关公在民间也被视为<b>武财神</b>，掌管财运和事业。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>财源广进、事业顺利、生意兴隆、小人远离、守护家宅。特别适合创业者、经商者、求事业发展者礼拜。</div>
+      </div>
+
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">🥁</span><h4 style="font-size:.95rem;color:#3a1a0a">鼓楼 · 暮鼓沉淀</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">鼓声震法界 · 息心归寂然</p>
+        <div class="meaning"><div class="label">📖 含义</div>伽蓝殿上方为<b>鼓楼</b>。傍晚鼓声沉稳有力，与钟楼对应——<b>晨钟暮鼓</b>，一呼一应，提醒世人一日将尽，当反省自心。钟鼓之声，是寺院日常作息的讯号，也象征着佛法的传播。</div>
+        <div class="tip">💡 小提示：天王殿前左右各一座楼阁，东钟西鼓。想象晨钟暮鼓之音，亦是修行。</div>
+      </div>
+    </div>
+
+    <!-- 后山 · 文殊院 -->
+    <h3 style="font-size:1.1rem;color:#3a1a0a;margin:24px 0 16px;letter-spacing:2px;text-align:center">⛰ 后山 · 文殊院</h3>
+
+    <div class="hall-card">
+      <div class="hall-icon">📖</div>
+      <h3>文殊院 · 智慧第一</h3>
+      <div class="hall-sub">后山洗心池旁 · 五老峰前</div>
+      <p style="font-size:.9rem;margin-bottom:16px">大悲殿后方右转，沿路前行至后山，可见<b>洗心池</b>——一汪清泉，寓意"洗去心尘"。池旁便是<b>文殊院</b>，供奉<b>文殊菩萨</b>。此处环境清幽，背靠五老峰，远离中轴线的香客喧嚣，是静心礼拜的好去处。</p>
+
+      <div style="margin-bottom:14px">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">📖</span><h4 style="font-size:.95rem;color:#3a1a0a">文殊菩萨</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">大智文殊 · 七佛之师</p>
+        <div class="meaning"><div class="label">📖 含义</div>文殊菩萨是<b>智慧的化身</b>，为释迦牟尼佛的左胁侍，专司智慧。坐骑为青狮（象征智慧威猛），手持宝剑（斩断烦恼），经典称其为"七佛之师"，意为过去七位佛都曾由文殊菩萨教导。其智慧是<b>"般若"智慧</b>——看透事物本质、破除无明的大智慧。</div>
+        <div class="pray-for"><div class="label">🙏 求什么</div>学业进步、考试顺利、智慧增长、决策明断、开悟破迷。尤其适合学生、考生、需要做重要决策者礼拜。</div>
+      </div>
+
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-size:1.3rem">💧</span><h4 style="font-size:.95rem;color:#3a1a0a">洗心池</h4></div>
+        <p style="font-size:.8rem;color:#b83c1a;margin-bottom:6px">洗心池畔 · 涤除尘虑</p>
+        <div class="meaning"><div class="label">📖 含义</div>洗心池位于文殊院旁，寓意<b>"洗去心尘"</b>。拜完文殊菩萨后，可在池边稍作停留，以手掬水（或静观池水），观想洗净心中烦恼杂念，以清净心面对生活。<br><span style="color:#b83c1a;font-size:.82rem">洗心池畔多摩崖石刻，如"心即是佛""为善最乐"。</span></div>
+        <div class="tip">💡 建议：先到洗心池净心，再拜文殊求智慧；或先拜文殊，再到池边静心体会——两种顺序皆可，随缘而行。</div>
+      </div>
+    </div>
+
+    <!-- 五老峰 -->
+    <div class="hall-card" style="border-left-color:#5a8a5a">
+      <div class="hall-icon">⛰</div>
+      <h3>五老峰 · 鹭岛名山</h3>
+      <p style="font-size:.9rem;margin-bottom:12px">寺右侧有"五老峰登山道"指示牌，也可从文殊院侧继续向上。全程石阶，坡度平缓，登顶约<b>20-30分钟</b>。沿途可见多处<b>摩崖石刻</b>——"心即是佛""为善最乐""佛"字等，句句禅机。</p>
+      <p style="font-size:.9rem;margin-bottom:12px">山顶观景平台可俯瞰<b>厦门大学</b>上弦场、芙蓉湖，远眺<b>环岛路海岸线</b>和<b>鼓浪屿日光岩</b>，山海相映，心旷神怡。</p>
+      <div class="tip" style="border-left-color:#5a8a5a;background:#f0f8f0">💡 建议：拜佛结束后登山，身心皆得舒展，是"身心双修"的圆满收尾。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECTION 4: 速查表 ==================== -->
+<section id="quickref" class="section">
+  <div class="section-alt">
+    <div class="section-header">
+      <div class="section-number">❹</div>
+      <h2>速查表 · 求什么拜哪尊</h2>
+      <p>一键对照，心有所向</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>位置</th>
+            <th>殿堂</th>
+            <th>佛菩萨</th>
+            <th>主要祈求</th>
+            <th>礼拜提示</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>中轴第一殿</td>
+            <td>天王殿</td>
+            <td>弥勒佛</td>
+            <td>开心豁达 · 化解烦恼</td>
+            <td>入寺先拜 · 合掌鞠躬</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td>四大天王</td>
+            <td>风调雨顺 · 事业顺遂</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td>韦驮菩萨</td>
+            <td>出入平安 · 避灾护身</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>天王殿两侧</td>
+            <td>地藏殿（东）</td>
+            <td>地藏王菩萨</td>
+            <td>超度祖先 · 父母延寿 · 消业障</td>
+            <td>钟楼下方</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td>伽蓝殿（西）</td>
+            <td>伽蓝菩萨（关公）</td>
+            <td>财源广进 · 事业兴旺 · 小人远离</td>
+            <td>鼓楼下方</td>
+          </tr>
+          <tr>
+            <td>中轴正殿</td>
+            <td>大雄宝殿</td>
+            <td>释迦牟尼佛（正）</td>
+            <td>智慧增长 · 学业工作 · 方向抉择</td>
+            <td>正殿大拜 · 殿内禁拍照</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td>药师佛（左）</td>
+            <td>身体健康 · 祛病延年</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td>阿弥陀佛（右）</td>
+            <td>福寿绵长 · 长辈安康</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td>十八罗汉</td>
+            <td>随缘礼拜 · 修行护持</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>中轴</td>
+            <td>大悲殿</td>
+            <td>四面千手观音</td>
+            <td>一切皆可 · 有求必应</td>
+            <td>顺时针绕殿三圈</td>
+          </tr>
+          <tr>
+            <td>中轴</td>
+            <td>藏经阁</td>
+            <td>二十八尊缅甸玉佛</td>
+            <td>智慧 · 恭敬三宝</td>
+            <td>阁前合掌 · 内部不开放</td>
+          </tr>
+          <tr>
+            <td>后山</td>
+            <td>文殊院</td>
+            <td>文殊菩萨</td>
+            <td>学业考试 · 智慧决策 · 开悟破迷</td>
+            <td>洗心池旁 · 静心礼拜</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECTION 5: 礼佛礼仪 ==================== -->
+<section id="etiquette" class="section">
+  <div class="section-alt">
+    <div class="section-header">
+      <div class="section-number">❺</div>
+      <h2>礼佛礼仪 · 如法如仪</h2>
+      <p>入寺即是入清净地，如法礼拜福慧双修</p>
+    </div>
+
+    <div class="etiquette-grid">
+      <div class="etiquette-item">
+        <div class="icon">👕</div>
+        <h4>衣着得体</h4>
+        <p>不穿短裙、短裤、拖鞋、背心，以素雅端庄为宜。入寺即是入清净地。</p>
+      </div>
+      <div class="etiquette-item">
+        <div class="icon">🪷</div>
+        <h4>敬香规范</h4>
+        <p>入口免费领一支香，不可自带香烛。举香至眉心，四方礼拜，插入天王殿前香炉。香不入殿。</p>
+      </div>
+      <div class="etiquette-item">
+        <div class="icon">📵</div>
+        <h4>殿内禁拍照</h4>
+        <p>天王殿、大雄宝殿、大悲殿内禁止拍摄。尊重佛像，也是尊重自己的一份恭敬心。</p>
+      </div>
+      <div class="etiquette-item">
+        <div class="icon">🤫</div>
+        <h4>保持安静</h4>
+        <p>不大声喧哗，手机调静音。寺院是修行之地，喧闹有失恭敬。</p>
+      </div>
+      <div class="etiquette-item">
+        <div class="icon">🔄</div>
+        <h4>绕殿方向</h4>
+        <p>绕佛、绕殿皆应<b>顺时针</b>方向行走（左进右出），称为"右绕"，是佛教最恭敬的绕行方式。</p>
+      </div>
+      <div class="etiquette-item">
+        <div class="icon">🧘</div>
+        <h4>礼拜姿势</h4>
+        <p>合掌：十指并拢，掌心虚空，如捧珍宝。问讯：鞠躬90度。跪拜：双膝跪地，双手掌心向上接佛足。</p>
+      </div>
+      <div class="etiquette-item">
+        <div class="icon">🧹</div>
+        <h4>门槛禁忌</h4>
+        <p>寺院门槛代表佛的肩膀，<b>不可踩踏</b>，应跨步而过。男客先跨左脚，女客先跨右脚。</p>
+      </div>
+      <div class="etiquette-item">
+        <div class="icon">⏰</div>
+        <h4>最佳时间</h4>
+        <p>开放时间 4:00-18:30（夏季延至19:00）。建议<b>上午8:00-10:00</b>前往，清净凉爽，人少心静。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECTION 6: 实用信息 ==================== -->
+<section id="info" class="section">
+  <div class="section-alt">
+    <div class="section-header">
+      <div class="section-number">❻</div>
+      <h2>实用信息 · 轻松前往</h2>
+      <p>说走就走，心中有数</p>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="icon">📍</div>
+        <h4>地址</h4>
+        <p>厦门市思明区思明南路515号</p>
+      </div>
+      <div class="info-card">
+        <div class="icon">🚌</div>
+        <h4>交通</h4>
+        <p>地铁3号线"厦门大学站"步行5分钟<br>公交1/21/45/751/841路至"厦大南普陀站"</p>
+      </div>
+      <div class="info-card">
+        <div class="icon">🎫</div>
+        <h4>门票与开放</h4>
+        <p><b>免费 · 无需预约</b><br>4:00-18:30（夏季延至19:00）<br>入口免费赠香一支</p>
+      </div>
+      <div class="info-card">
+        <div class="icon">🥮</div>
+        <h4>素饼推荐</h4>
+        <p>南普陀素饼（绿豆/南瓜/椰子味）<br>寺内素菜馆或法物流通处可购买<br>约15-20元/盒，伴手礼首选</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /.container -->
+
+<!-- === Footer === -->
+<footer>
+  <p class="blessing">🙏 愿以此功德，庄严佛净土 · 上报四重恩，下济三途苦 🙏</p>
+  <p>南普陀寺 · 拜佛指引详解 · 心诚则灵</p>
+  <p style="margin-top:8px;font-size:.78rem;opacity:.5">资料整理自南普陀寺官方信息及实地参访经验 · 2026年</p>
+  <p style="font-size:.72rem;opacity:.4;margin-top:4px">创作者：River · 仅供参考，具体以寺院现场为准</p>
+</footer>
+
+</body>
+</html>
